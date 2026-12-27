@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="80" viewBox="0 0 280 80">
+  <title>Download for Windows</title>
+  <defs>
+    <linearGradient id="blue" x2="1" y2=".4">
+      <stop stop-color="#165de1"/>
+      <stop offset=".55" stop-color="#4338ca"/>
+      <stop offset="1" stop-color="#6925c5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".2" cy="0" r=".85">
+      <stop stop-color="#72dfff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#80baff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="5" y="5" width="270" height="70" rx="17" fill="url(#blue)"/>
+  <rect x="5.75" y="5.75" width="268.5" height="68.5" rx="16.25" fill="url(#glow)" stroke="white" stroke-opacity=".28" stroke-width="1.5"/>
+  <path fill="white" d="M22 29l10-1.5v11.6H22zm12-1.8 13-2v13.9H34zM22 41h10v11.6L22 51zm12 0h13v13.8l-13-2z"/>
+  <text x="155" y="46.5" fill="white" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="bold" font-size="18">Download for Windows</text>
+</svg>
