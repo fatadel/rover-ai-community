@@ -8,6 +8,8 @@
   <a href="https://roverai.ai/download/mac?source=github"><img src="assets/mac.svg" alt="Download for macOS" width="240"></a>
 </p>
 
+*If you see a Windows SmartScreen warning when downloading, see [this guide](https://roverai.ai/guides/smart-screen).*
+
 ## About this repository
 
 This is a community page created very recently, so it is mostly empty now. Feel free to report issues or request features here. We also plan to do "What's New" type of posts for new releases later. If you like Rover AI - feel free to give it a star ⭐
